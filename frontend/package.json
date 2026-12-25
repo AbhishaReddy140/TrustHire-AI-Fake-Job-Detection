@@ -1,6 +1,19 @@
 {
-  "name": "fake-job-detection-frontend", "private": true, "version": "1.0.0", "type": "module",
-  "scripts": {"dev": "vite --host 127.0.0.1", "build": "vite build", "preview": "vite preview"},
-  "dependencies": {"@vitejs/plugin-react":"latest", "vite":"latest", "react":"latest", "react-dom":"latest", "lucide-react":"^0.468.0"},
-  "devDependencies": {}
+  "name": "fake-job-detection-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "^0.468.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "recharts": "^3.11.3",
+    "vite": "latest"
+  }
 }
