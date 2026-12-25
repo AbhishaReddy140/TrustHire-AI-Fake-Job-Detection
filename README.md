@@ -69,7 +69,7 @@ AI_Fake_Job_Internship_Detection_System/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/AbhishaReddy140/TrustHire-AI-Fake-Job-Detection.git
 cd AI_Fake_Job_Internship_Detection_System
 ```
 
