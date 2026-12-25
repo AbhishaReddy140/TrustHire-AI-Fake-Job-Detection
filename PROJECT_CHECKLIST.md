@@ -1,0 +1,11 @@
+# Implementation checklist
+- [ ] Review requirements and decide project scope
+- [ ] Find a permitted labeled dataset and document its source/license
+- [ ] Audit labels, class balance, duplicates and leakage
+- [ ] Train baseline and compare alternatives
+- [ ] Evaluate fraud precision, recall, F1 and PR-AUC on held-out data
+- [ ] Calibrate scores before calling them confidence
+- [ ] Test internship-specific examples
+- [ ] Add secure login and privacy controls before public deployment
+- [ ] Test error handling, input limits, accessibility and security
+- [ ] Prepare screenshots, evaluation report, README and demo
